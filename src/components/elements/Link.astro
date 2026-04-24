@@ -1,0 +1,31 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { localizeHref } from "../../i18n";
+
+interface Props extends HTMLAttributes<"a"> {
+    href: string;
+    variant: "inline" | "button" | "nav";
+    newWindow?: boolean;
+}
+
+const { href, variant, newWindow = false, class: className, ...rest} = Astro.props;
+const localizedHref = localizeHref(href, Astro.url.pathname);
+
+// common styling for all link variants
+const baseStyle = "text-base-900"
+
+// styling for each variant
+const variantStyle = {
+    inline: "font-mono font-semibold hover:text-base-700 underline underline-offset-3",
+    button: "font-grunge lang-cjk-normal-case px-6 py-2 border-2 border-base-900 hover:bg-base-900 hover:text-base-100 text-24 uppercase tracking-wide",
+    nav: "font-grunge lang-cjk-normal-case hover:text-base-700 text-24 uppercase underline underline-offset-4 decoration-2 tracking-wide"
+}
+---
+
+<a href={localizedHref} 
+    class:list={[baseStyle, variantStyle[variant], className]}
+    target={newWindow ? "_blank" : undefined}
+    rel={newWindow ? "noopener noreferrer" : undefined}
+    {...rest}>
+    <slot />
+</a>

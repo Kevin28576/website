@@ -1,0 +1,15 @@
+﻿---
+import WorksListPage from "../../components/pages/WorksListPage.astro";
+
+import type { GetStaticPaths } from "astro";
+import { getCollection } from "astro:content";
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const works = await getCollection("works", ({ data }) => !data.isDraft);
+  return paginate(works, { pageSize: 6 });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<WorksListPage page={page} />

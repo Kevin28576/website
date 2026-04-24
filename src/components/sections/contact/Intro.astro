@@ -1,0 +1,19 @@
+﻿---
+// components
+import Heading from "../../elements/Heading.astro";
+import Container from "../../elements/Container.astro";
+import Text from "../../elements/Text.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={"xl"} class="text-center text-base-900 flex flex-col items-center">
+  <Heading tagName="h1" tagSize="h1" class="reveal" data-reveal="up">{copy.contactPage.intro.heading}</Heading>
+  <div class="max-w-3xl flex flex-col gap-4 reveal" data-reveal="up" style="--reveal-delay: 90ms;">
+    <Text variant={"xl"}>{copy.contactPage.intro.lead}</Text>
+    <Text variant={"sm"}>{copy.contactPage.intro.paragraphOne}</Text>
+    <Text variant={"sm"}>{copy.contactPage.intro.paragraphTwo}</Text>
+  </div>
+</Container>

@@ -1,0 +1,18 @@
+﻿---
+// components
+import Container from "../../elements/Container.astro";
+import ContactItem from "./ContactItem.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={"md"}>
+  <div class="flex lg:flex-row flex-col gap-8 text-base-900">
+    <div class="reveal" data-reveal="up"><ContactItem title={copy.contactPage.details.email} contact="kevin@cloudxact.com" /></div>
+    <div class="reveal" data-reveal="up" style="--reveal-delay: 60ms;"><ContactItem title="Discord" contact="@krick_tw" /></div>
+    <div class="reveal" data-reveal="up" style="--reveal-delay: 120ms;"><ContactItem title="Instagram" contact="kevin_10._.01" /></div>
+    <div class="reveal" data-reveal="up" style="--reveal-delay: 180ms;"><ContactItem title="GitHub" contact="github.com/Kevin28576" /></div>
+  </div>
+</Container>

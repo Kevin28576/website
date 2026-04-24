@@ -1,0 +1,30 @@
+﻿---
+// components
+import Heading from "../../elements/Heading.astro";
+import Text from "../../elements/Text.astro";
+import Container from "../../elements/Container.astro";
+import Link from "../../elements/Link.astro";
+import ImageContainer from "../../elements/ImageContainer.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+// assets
+import kevin2 from "../../../assets/images/kevin2.jpg";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={"xl"}>
+  <Heading tagName="h2" tagSize="h2" class="text-center reveal" data-reveal="up">{copy.home.about.heading}</Heading>
+  <div class="flex lg:flex-row lg:gap-16 gap-10 flex-col">
+    <div class="flex flex-col items-start gap-6 lg:pt-6 text-base-900 lg:flex-1 reveal" data-reveal="left" style="--reveal-delay: 70ms;">
+      <Text variant={"xl"}>{copy.home.about.intro}</Text>
+      <Text variant={"sm"}>{copy.home.about.paragraphOne}</Text>
+      <Text variant={"sm"}>{copy.home.about.paragraphTwo}</Text>
+      <Link variant={"button"} href="/about">{copy.home.about.cta}</Link>
+    </div>
+    <div class="w-full lg:h-[500px] h-auto lg:flex-1 reveal" data-reveal="right" style="--reveal-delay: 140ms;">
+      <ImageContainer src={kevin2} alt={copy.home.about.imageAlt} />
+    </div>
+  </div>
+</Container>

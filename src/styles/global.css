@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@plugin "tailwindcss-noise";
+
+@theme {
+    /* COLORS */
+    --color-base-100: oklch(14% 0.004 49.25);
+    --color-base-200: oklch(21% 0.006 56.043);
+    --color-base-300: oklch(26% 0.007 34.298);
+    --color-base-400: oklch(37% 0.01 67.558);
+    --color-base-500: oklch(44% 0.011 73.639);
+    --color-base-600: oklch(55% 0.013 58.071);
+    --color-base-700: oklch(70% 0.01 56.259);
+    --color-base-800: oklch(86% 0.005 56.366);
+    --color-base-900: oklch(98% 0.001 106.423);
+
+    /* FONTS */
+    --font-grunge: var(--font-grunge);
+    --font-mono: var(--font-mono);
+    --font-cjk: var(--font-cjk);
+
+    /* TEXT SIZES */
+    --text-216: 13.5rem;
+    --text-128: 8rem;
+    --text-96: 6rem;
+    --text-80: 5rem;
+    --text-64: 4rem;
+    --text-48: 3rem;
+    --text-40: 2.5rem;
+    --text-32: 2rem;
+    --text-24: 1.5rem;
+    --text-20: 1.25rem;
+    --text-16: 1rem;
+    --text-12: 0.75rem;
+
+    /* ANIMATIONS */
+    --animate-spin: spin 5s linear infinite;
+    @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+    }
+
+    /* BREAKPOINTS */
+    --breakpoint-xsm: 320px;
+    --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1200px;
+    --breakpoint-xl: 1440px;
+}
+
+html[data-lang="zh"] .font-grunge,
+html[data-lang="zh"] .font-mono {
+    font-family: var(--font-cjk), "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+html[data-lang="zh"] .font-grunge {
+    letter-spacing: 0.02em;
+}
+
+html[data-lang="zh"] .lang-cjk-normal-case {
+    text-transform: none;
+}
+
+html.js .reveal {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+    filter: blur(2px);
+    transition:
+        opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 720ms cubic-bezier(0.22, 1, 0.36, 1),
+        filter 720ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+}
+
+html.js .reveal[data-reveal="left"] {
+    transform: translate3d(-28px, 0, 0);
+}
+
+html.js .reveal[data-reveal="right"] {
+    transform: translate3d(28px, 0, 0);
+}
+
+html.js .reveal[data-reveal="up"] {
+    transform: translate3d(0, 28px, 0);
+}
+
+html.js .reveal[data-reveal="zoom"] {
+    transform: translate3d(0, 20px, 0) scale(0.96);
+}
+
+html.js .reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: blur(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.js .reveal {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        transition: none;
+    }
+}

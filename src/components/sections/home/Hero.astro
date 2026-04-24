@@ -1,0 +1,30 @@
+﻿---
+// components
+import Container from "../../elements/Container.astro";
+import Text from "../../elements/Text.astro";
+import Heading from "../../elements/Heading.astro";
+import ImageContainer from "../../elements/ImageContainer.astro";
+import Link from "../../elements/Link.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+// assets
+import kevin from "../../../assets/images/kevin.png";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={"xl"} class="flex flex-col gap-8 min-h-screen">
+  <Text variant={"xl"} class="text-base-900 lg:max-w-1/3 md:max-w-1/2 w-full reveal" data-reveal="up">
+    {copy.home.hero.intro}
+  </Text>
+  <Container class="flex md:flex-row flex-col gap-8">
+    <Container class="md:flex-2 flex flex-col items-start gap-4 reveal" data-reveal="left" style="--reveal-delay: 100ms;">
+      <Link variant={"button"} href="/contact" class="reveal" data-reveal="up" style="--reveal-delay: 120ms;">{copy.home.hero.cta}</Link>
+      <Heading tagName="h1" tagSize="h1" class="reveal" data-reveal="up" style="--reveal-delay: 180ms;">{copy.home.hero.name}</Heading>
+    </Container>
+    <Container class="h-full md:h-[500px] flex-1 reveal" data-reveal="right" style="--reveal-delay: 160ms;">
+      <ImageContainer src={kevin} alt={copy.home.hero.imageAlt} />
+    </Container>
+  </Container>
+</Container>

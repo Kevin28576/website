@@ -1,0 +1,106 @@
+﻿---
+import type { CollectionEntry, GetStaticPaths } from "astro";
+import { getCollection } from "astro:content";
+
+import HomePage from "../../components/pages/HomePage.astro";
+import AboutPage from "../../components/pages/AboutPage.astro";
+import ContactPage from "../../components/pages/ContactPage.astro";
+import NotFoundPage from "../../components/pages/NotFoundPage.astro";
+import WorksListPage from "../../components/pages/WorksListPage.astro";
+import WorkDetailPage from "../../components/pages/WorkDetailPage.astro";
+
+import {
+  DEFAULT_LANGUAGE,
+  NON_DEFAULT_LANGUAGES,
+  type Language,
+} from "../../i18n";
+
+type WorksPageData = {
+  currentPage: number;
+  data: CollectionEntry<"works">[];
+  url: {
+    prev?: string;
+    next?: string;
+  };
+};
+
+type LocalizedRouteProps =
+  | { view: "home" }
+  | { view: "about" }
+  | { view: "contact" }
+  | { view: "works-list"; page: WorksPageData }
+  | { view: "work-detail"; work: CollectionEntry<"works"> };
+
+export const getStaticPaths = (async () => {
+  const pageSize = 6;
+  const worksPathForPage = (pageNumber: number): string =>
+    pageNumber === 1 ? "works" : `works/${pageNumber}`;
+  const worksUrlForPage = (language: Language, pageNumber: number): string =>
+    pageNumber === 1 ? `/${language}/works` : `/${language}/works/${pageNumber}`;
+
+  const works = await getCollection("works", ({ data }) => !data.isDraft);
+  const pageCount = Math.max(1, Math.ceil(works.length / pageSize));
+  const paths: {
+    params: { lang: Language; route?: string };
+    props: LocalizedRouteProps;
+  }[] = [];
+
+  for (const language of NON_DEFAULT_LANGUAGES) {
+    paths.push({ params: { lang: language }, props: { view: "home" } });
+    paths.push({ params: { lang: language, route: "about" }, props: { view: "about" } });
+    paths.push({ params: { lang: language, route: "contact" }, props: { view: "contact" } });
+
+    for (let pageNumber = 1; pageNumber <= pageCount; pageNumber += 1) {
+      const start = (pageNumber - 1) * pageSize;
+      const end = start + pageSize;
+      const pageData = works.slice(start, end);
+      const prevPageNumber = pageNumber - 1;
+      const nextPageNumber = pageNumber + 1;
+
+      paths.push({
+        params: { lang: language, route: worksPathForPage(pageNumber) },
+        props: {
+          view: "works-list",
+          page: {
+            currentPage: pageNumber,
+            data: pageData,
+            url: {
+              prev:
+                prevPageNumber >= 1
+                  ? worksUrlForPage(language, prevPageNumber)
+                  : undefined,
+              next:
+                nextPageNumber <= pageCount
+                  ? worksUrlForPage(language, nextPageNumber)
+                  : undefined,
+            },
+          },
+        },
+      });
+    }
+
+    for (const work of works) {
+      paths.push({
+        params: { lang: language, route: `works/${work.data.slug}` },
+        props: { view: "work-detail", work },
+      });
+    }
+  }
+
+  return paths;
+}) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Language };
+const routeProps = Astro.props as LocalizedRouteProps;
+
+if (!NON_DEFAULT_LANGUAGES.includes(lang) || lang === DEFAULT_LANGUAGE) {
+  Astro.response.status = 404;
+}
+---
+
+{routeProps.view === "home" && <HomePage />}
+{routeProps.view === "about" && <AboutPage />}
+{routeProps.view === "contact" && <ContactPage />}
+{routeProps.view === "works-list" && <WorksListPage page={routeProps.page} />}
+{routeProps.view === "work-detail" && <WorkDetailPage work={routeProps.work} />}
+{(!NON_DEFAULT_LANGUAGES.includes(lang) || lang === DEFAULT_LANGUAGE) && <NotFoundPage />}

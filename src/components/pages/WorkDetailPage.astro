@@ -1,0 +1,83 @@
+﻿---
+import type { CollectionEntry } from "astro:content";
+
+// Layout
+import Layout from "../../layouts/Layout.astro";
+
+// Styling
+import "../../styles/markdown.css";
+
+// Components
+import Container from "../elements/Container.astro";
+import Heading from "../elements/Heading.astro";
+import Text from "../elements/Text.astro";
+import ImageContainer from "../elements/ImageContainer.astro";
+import Link from "../elements/Link.astro";
+import { getLanguageFromPathname, getTranslations } from "../../i18n";
+
+// Routing
+import { render } from "astro:content";
+
+const { work } = Astro.props as { work: CollectionEntry<"works"> };
+const { Content } = await render(work);
+const {
+  title,
+  client,
+  category,
+  services,
+  year,
+  description,
+  featuredImage,
+  imageTwo,
+  imageThree,
+  imageFour,
+  liveSite,
+} = work.data;
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+const details = [
+  { heading: copy.works.client, text: `${client}` },
+  { heading: copy.works.category, text: `${category}` },
+  { heading: copy.works.services, text: `${services}` },
+  { heading: copy.works.year, text: `${year}` },
+];
+---
+
+<Layout title={`${copy.works.detailTitlePrefix} ${title}`} description={description}>
+  <Container variant={"xl"} aria-label={copy.works.workDetailsAria} class="items-center">
+    <Heading tagName="h1" tagSize="h1" class="text-center reveal" data-reveal="up">{title}</Heading>
+    <div class="w-full md:h-[600px] h-[300px] reveal" data-reveal="zoom" style="--reveal-delay: 80ms;">
+      <ImageContainer src={featuredImage} alt={title} />
+    </div>
+    <div class="flex flex-col gap-7 md:grid md:grid-cols-4 reveal" data-reveal="up" style="--reveal-delay: 120ms;">
+      {
+        details.map((detail) => (
+          <div class="text-center">
+            <Heading tagName="h2" tagSize="h4" class="mb-2">{detail.heading}</Heading>
+            <Text variant={"sm"} class="text-base-900">{detail.text}</Text>
+          </div>
+        ))
+      }
+    </div>
+    <Link variant={"button"} href={liveSite} class="reveal" data-reveal="up" style="--reveal-delay: 150ms;">{copy.works.liveSite}</Link>
+    <div class="md:max-w-3xl text-base-900 reveal" data-reveal="up" style="--reveal-delay: 180ms;">
+      <Text variant={"xl"}>{description}</Text>
+    </div>
+    <div class="flex md:flex-row flex-col gap-7">
+      <div class="reveal" data-reveal="left">
+        <ImageContainer src={imageTwo} alt={title} />
+      </div>
+      <div class="reveal" data-reveal="right" style="--reveal-delay: 80ms;">
+        <ImageContainer src={imageThree} alt={title} />
+      </div>
+    </div>
+    <article class="markdown-content md:max-w-3xl flex flex-col gap-4 reveal" data-reveal="up">
+      <Content />
+    </article>
+    <div class="w-full md:h-[600px] h-[300px] reveal" data-reveal="zoom">
+      <ImageContainer src={imageFour} alt={title} />
+    </div>
+    <Link variant={"button"} href="/works" class="reveal" data-reveal="up">{copy.works.allWorks}</Link>
+  </Container>
+</Layout>

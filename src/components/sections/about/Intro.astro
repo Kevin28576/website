@@ -1,0 +1,27 @@
+﻿---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+import Text from "../../elements/Text.astro";
+import ImageContainer from "../../elements/ImageContainer.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+// assets
+import kevin from "../../../assets/images/kevin.png";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={"xl"}>
+  <Heading tagName="h1" tagSize="h1" class="text-center reveal" data-reveal="up">{copy.aboutPage.intro.heading}</Heading>
+  <div class="flex md:flex-row flex-col gap-16 md:items-center">
+    <div class="flex-1 flex flex-col gap-7 reveal" data-reveal="left" style="--reveal-delay: 70ms;">
+      <Text variant={"xl"} class="text-base-900">{copy.aboutPage.intro.paragraphOne}</Text>
+      <Text variant={"sm"} class="text-base-900">{copy.aboutPage.intro.paragraphTwo}</Text>
+    </div>
+    <div class="flex-1 md:h-[500px] w-full reveal" data-reveal="right" style="--reveal-delay: 130ms;">
+      <ImageContainer src={kevin} alt={copy.aboutPage.intro.imageAlt} />
+    </div>
+  </div>
+</Container>

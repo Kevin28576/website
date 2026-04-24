@@ -1,0 +1,28 @@
+﻿---
+// components
+import Container from "../../elements/Container.astro";
+import ContainerBottom from "../../elements/ContainerBottom.astro";
+import Heading from "../../elements/Heading.astro";
+import Dropdown from "../../elements/Dropdown.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+const faq = copy.home.faq.items;
+---
+
+<Container variant={"md"}>
+  <Heading tagName="h2" tagSize="h2" class="text-center reveal" data-reveal="up">{copy.home.faq.heading}</Heading>
+  <div class="flex flex-col gap-4 reveal" data-reveal="up" style="--reveal-delay: 80ms;">
+    <Container class="flex flex-col gap-4 p-6 border-3 border-base-900">
+      {
+        faq.map((q, index) => (
+          <div class="reveal" data-reveal="up" style={`--reveal-delay: ${index * 60}ms;`}>
+            <Dropdown title={`${index + 1}. ${q.title}`} text={q.text} />
+          </div>
+        ))
+      }
+    </Container>
+    <ContainerBottom />
+  </div>
+</Container>

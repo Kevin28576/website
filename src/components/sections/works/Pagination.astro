@@ -1,0 +1,29 @@
+---
+// components
+import Link from "../../elements/Link.astro";
+import Container from "../../elements/Container.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+// props
+type Props = {
+    prev?: string;
+    next?: string;
+}
+
+const { prev, next } = Astro.props;
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={'lg'}>
+    {
+        prev && (
+            <Link variant={'button'} href={prev}>{copy.works.previous}</Link>
+        )
+    }
+    {
+        next && (
+            <Link variant={'button'} href={next}>{copy.works.next}</Link>
+        )
+    }
+</Container>

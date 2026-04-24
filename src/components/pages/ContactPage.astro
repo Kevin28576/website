@@ -1,0 +1,17 @@
+﻿---
+// layout
+import Layout from "../../layouts/Layout.astro";
+
+// components
+import Intro from "../sections/contact/Intro.astro";
+import ContactDetails from "../sections/contact/ContactDetails.astro";
+import { getLanguageFromPathname, getTranslations } from "../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Layout title={copy.contactPage.title} description={copy.seo.contactDescription}>
+  <Intro />
+  <ContactDetails />
+</Layout>

@@ -1,0 +1,62 @@
+﻿---
+// components
+import Container from "../elements/Container.astro";
+import Heading from "../elements/Heading.astro";
+import Text from "../elements/Text.astro";
+import Link from "../elements/Link.astro";
+import { getLanguageFromPathname, getTranslations } from "../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+
+// links
+const socials = [
+  { title: copy.footer.socials.discord, href: "https://discordapp.com/users/747071881169076264" },
+  { title: copy.footer.socials.instagram, href: "https://www.instagram.com/kevin_10._.01/" },
+  { title: copy.footer.socials.github, href: "https://github.com/Kevin28576" },
+  { title: "Email", href: "mailto:kevin@cloudxact.com" },
+  { title: "CloudXact", href: "https://www.cloudxact.com" },
+];
+
+const navigation = [
+  { title: copy.navigation.home, href: "/" },
+  { title: copy.navigation.works, href: "/works" },
+  { title: copy.navigation.about, href: "/about" },
+  { title: copy.navigation.contact, href: "/contact" },
+];
+---
+
+<Container variant={"xl"} class="mt-32 pb-8">
+  <div class="flex flex-col gap-10 md:flex-row">
+    <div class="flex-1 md:text-left text-center">
+      <Heading tagName="h3" tagSize="h4" class="text-base-900 mb-5">
+        {copy.footer.socialsHeading}
+      </Heading>
+      <ul>
+        {
+          socials.map((social) => (
+            <li><Link variant={"nav"} href={social.href}>{social.title}</Link></li>
+          ))
+        }
+      </ul>
+    </div>
+    <div class="flex-1 md:text-right text-center">
+      <Heading tagName="h3" tagSize="h4" class="text-base-900 mb-5">
+        {copy.footer.navigationHeading}
+      </Heading>
+      <ul>
+        {
+          navigation.map((navLink) => (
+            <li><Link variant={"nav"} href={navLink.href}>{navLink.title}</Link></li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+  <div class="flex flex-col text-center">
+    <Text variant={"sm"} class="text-base-900">{copy.footer.copyright}</Text>
+    <Text variant={"sm"} class="text-base-900">
+      {copy.footer.builtWithStart}<Link variant={"inline"} href="https://astro.build">Astro</Link>{copy.footer.builtWithMiddle}<Link variant={"inline"} href="https://jessgaspar.dev">Jess Gaspar</Link>{copy.footer.builtWithEnd}
+    </Text>
+  </div>
+</Container>

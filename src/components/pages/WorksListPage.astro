@@ -1,0 +1,25 @@
+﻿---
+// layout
+import Layout from "../../layouts/Layout.astro";
+
+// components
+import Heading from "../elements/Heading.astro";
+import Container from "../elements/Container.astro";
+import Text from "../elements/Text.astro";
+import { getLanguageFromPathname, getTranslations } from "../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Layout
+  title={copy.works.title}
+  description={copy.seo.worksDescription}
+>
+  <Container variant={"md"} class="items-center text-center">
+    <Heading tagName="h1" tagSize="h1" class="reveal" data-reveal="up">{copy.works.title}</Heading>
+    <Text variant={"xl"} class="text-base-900 reveal" data-reveal="up" style="--reveal-delay: 90ms;">
+      正在整理中，敬請期待。
+    </Text>
+  </Container>
+</Layout>

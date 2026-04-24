@@ -1,0 +1,364 @@
+{
+  "seo": {
+    "homeDescription": "Kevin Tai | Student developer focusing on AI training, system integration, and backend development. Founder of CloudXact and creator of various innovative technical projects.",
+    "aboutDescription": "Learn about my background and technical journey.",
+    "contactDescription": "Contact me to discuss development collaborations, project commissions, or technical exchange.",
+    "worksDescription": "Browse my portfolio.",
+    "notFoundDescription": "Page not found (404)"
+  },
+  "navigation": {
+    "home": "Home",
+    "works": "Works",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open Menu",
+    "closeMenu": "Close Menu"
+  },
+  "footer": {
+    "socialsHeading": "Socials",
+    "navigationHeading": "Navigation",
+    "socials": {
+      "discord": "Discord",
+      "instagram": "Instagram",
+      "twitter": "Twitter",
+      "github": "GitHub"
+    },
+    "copyright": "Kevin © 2026 All Rights Reserved",
+    "builtWithStart": "Built with",
+    "builtWithMiddle": "framework, template provided by",
+    "builtWithEnd": ""
+  },
+  "languageSwitcher": {
+    "title": "Language"
+  },
+  "home": {
+    "title": "Home",
+    "hero": {
+      "intro": "Hi, I'm Kevin. I am the founder of CloudXact and a student developer passionate about exploring technical boundaries. I focus on backend architecture and software-hardware integration, specializing in transforming complex logic into seamless products. From obtaining technical patents to successfully launching application services, I am dedicated to connecting the digital and physical worlds through code, realizing innovative product and technical imaginations through technology integration.",
+      "cta": "Project Discussion / Collaboration",
+      "name": "TAI, TZU-HENG",
+      "imageAlt": "Kevin"
+    },
+    "selectedWorks": {
+      "heading": "Selected Projects",
+      "cta": "View All Works"
+    },
+    "services": {
+      "heading": "Core Technical Competencies",
+      "items": [
+        {
+          "title": "Full-Stack System Integration",
+          "text": "Expert in cross-domain technical bridging, integrating software development, hardware control, and network architecture into complete solutions. Experienced in everything from underlying logic planning to final system deployment, ensuring multi-module systems run stably in real-world scenarios."
+        },
+        {
+          "title": "Automation & Computer Vision",
+          "text": "Focused on image recognition and intelligent automation integration, with experience in model training, inference optimization, and hardware-side deployment. Obtained a utility model patent applied to target-tracking shopping cart systems and participated in the 114th Academic Year Industrial High School Skills Competition in the Robot Arm Technology category, implementing precise automated decision-making and visualization monitoring."
+        },
+        {
+          "title": "High-Performance Backend Development",
+          "text": "Building distributed API architectures with Node.js and TypeScript as the core, combined with Python for complex data processing and AI model inference. Prioritize data flow security and scalability, designing server environments capable of supporting high-concurrency requests and easy maintenance."
+        },
+        {
+          "title": "Real-time Data Processing & Integration",
+          "text": "Skilled in connecting multi-source APIs and implementing real-time data monitoring via WebSockets, with experience handling unstructured data. Able to design efficient scheduling tasks and data cleaning processes; in patent implementations, ensuring front-end visualization and monitoring systems receive accurate, low-latency real-time information."
+        },
+        {
+          "title": "Cloud & Infrastructure Operations",
+          "text": "Practical operation and maintenance experience with CloudXact services, proficient in Linux environments, Docker containerized deployment, and network security configuration (Fortinet/Cisco). Capable of planning defensive architectures to ensure high-efficiency performance on both cloud and physical servers."
+        }
+      ]
+    },
+    "about": {
+      "heading": "About Me",
+      "intro": "I'm Kevin, a student developer focused on software-hardware integration and infrastructure, and the founder of CloudXact.",
+      "paragraphOne": "I am accustomed to starting from the essence of a problem, decomposing abstract requirements into precise system architectures. For me, the value of engineering lies not in 'feature completion' but in defining boundaries and ensuring system 'verifiability'. Whether it's an AI image recognition system that earned a utility model patent or a backend architecture supporting real-time data, I always strive for the optimal and most stable technical solution under complex constraints.",
+      "paragraphTwo": "Through the operation of CloudXact and the practical baptism of the National Industrial High School Skills Competition, I have learned how to handle pressure and technical challenges in real-world scenarios. I believe truly valuable technology must step out of the lab and solve problems stably in the real environment. I am passionate about transforming cutting-edge AI applications and automation technology into landing, impactful product entities.",
+      "cta": "Explore My Technical Journey",
+      "imageAlt": "Kevin"
+    },
+    "faq": {
+      "heading": "FAQ",
+      "items": [
+        {
+          "title": "What forms of technical collaboration do you currently offer?",
+          "text": "I currently specialize in providing 'Core Backend Development' and 'AI Vision System Integration' services. This includes high-performance RESTful/gRPC API design, distributed architecture planning, and encapsulating computer vision models (such as target tracking and image recognition) into callable system modules. Whether building backend services from scratch or landing AI into existing systems, I provide comprehensive technical support."
+        },
+        {
+          "title": "What is your core Tech Stack?",
+          "text": "I build high-concurrency backend systems and distributed architectures using TypeScript / Node.js, and utilize Python for AI model training (PyTorch/TensorFlow) and complex data streams. On the infrastructure side, I combine Docker containerization technology with Linux environments to achieve automated deployment and maintenance."
+        },
+        {
+          "title": "What details do you value in backend and API design?",
+          "text": "I pursue 'usability' and 'robustness' in APIs. During development, I use TypeScript / Node.js or Python as the core depending on environment needs, strictly following OpenAPI (Swagger) standards for documentation, and emphasizing data validation, error handling, and data flow security to ensure the backend architecture has good scalability and maintainability."
+        },
+        {
+          "title": "How do you ensure projects 'land' stably rather than just being prototypes?",
+          "text": "With practical experience participating in numerous national competitions and obtaining utility model patents, I deeply understand that system stability is the core of productization. I introduce unit testing and boundary stress testing early in development and pinpoint potential failure points through experimental design, continuing to maintain robust systems directly deployed in production environments."
+        },
+        {
+          "title": "What is the background of CloudXact operations?",
+          "text": "CloudXact is a technical studio I founded, focusing on cloud services and system development applications. Through actual operation of server architectures and maintaining network security (Fortinet/Cisco), I have accumulated rich practical experience, which allows me to optimize development processes and products from the perspective of operations and users."
+        },
+        {
+          "title": "Do you have remote collaboration and project management capabilities?",
+          "text": "Yes, I am accustomed to using Git for version control, documentation collaboration (Markdown/Notion), and asynchronous communication. Even in cross-regional collaborations, I ensure development nodes are transparent and progress is trackable, providing high-efficiency development communication."
+        }
+      ]
+    }
+  },
+  "aboutPage": {
+    "title": "About",
+    "intro": {
+      "heading": "Meeting Kevin",
+      "paragraphOne": "I am a student developer focused on system architecture and software-hardware integration. Currently operating CloudXact studio, I am dedicated to transforming complex logic into stable, running products.",
+      "paragraphTwo": "Since middle school, I began engaging with backend development and the creation of Discord bots. Upon entering high school, I delved deeper into backend development and automation control. I believe the value of technology lies in solving real-world problems; therefore, my development process starts with requirement analysis and ends with reliable system implementation. From obtaining utility model patents to operating cloud services, I continuously seek optimal solutions within constraints.",
+      "imageAlt": "Kevin"
+    },
+    "experience": {
+      "heading": "Technical Journey & Practice",
+      "items": [
+        {
+          "title": "Founder / Core Developer",
+          "place": "CloudXact",
+          "period": "2021.10 - Present",
+          "text": "Co-founded the studio and led the design of cloud server architecture. In addition to my role as founder, I am responsible for developing high-performance APIs, Docker containerized deployment, and network security maintenance, providing users with a stable system environment with basic defensive capabilities.",
+          "img": [
+            "../../../content/images/experience/cloudxact/1.png",
+            "../../../content/images/experience/cloudxact/2.png",
+            "../../../content/images/experience/cloudxact/3.png",
+            "../../../content/images/experience/cloudxact/4.png",
+            "../../../content/images/experience/cloudxact/5.png",
+            "../../../content/images/experience/cloudxact/6.png"
+          ]
+        },
+        {
+          "title": "20th Micromouse and Intelligent Wheel Robot Competition (Classic Drag Race)",
+          "place": "Primary Role: Programmer",
+          "period": "2024.07 - 2024.08",
+          "text": "Responsible for line-following algorithm conceptualization and motor PID control tuning. Optimized path-following logic in a high-speed competition environment to achieve precise and fast path following.",
+          "img": [
+            "../../../content/images/experience/tmirc2024/2.jpg",
+            "../../../content/images/experience/tmirc2024/3.jpg",
+            "../../../content/images/experience/tmirc2024/4.jpg"
+          ]
+        },
+        {
+          "title": "Chi-Ying Senior High School Electrical & Electronics Group Project Competition",
+          "place": "Project: Self-Driving Cart. Primary Role: Lead Inventor, Programmer, & Mechanical Designer",
+          "period": "2024.09 - 2025.01",
+          "text": "Led the prototype design of a self-driving shopping cart, integrating hardware sensors and embedded systems to verify the feasibility of software-hardware collaboration, successfully transforming it into a technical prototype with market potential.",
+          "img": [
+            "../../../content/images/experience/cyvs/FollowCart.drawio.png"
+          ]
+        },
+        {
+          "title": "65th Taoyuan City Science Fair - Senior High School Division (Computer & Information Science)",
+          "place": "Project: Self-Driving Cart—Research on Intelligent Shopping Cart Auto-Follow System Based on AI and Deep Vision. Primary Role: Lead Inventor, Programmer, & Mechanical Designer",
+          "period": "2024.01 - 2025.04",
+          "text": "In-depth research on CNN (Convolutional Neural Networks), implementing precise human feature recognition and dynamic following through vision model training. This research combined computer vision and automation control while I remained responsible for backend API design and invocation.",
+          "img": [
+            "../../../content/images/experience/science/1.png"
+          ]
+        },
+        {
+          "title": "114th National Specialized Subject & Creative Competition (Project Group)",
+          "place": "Project: Guide Dog Robot. Primary Role: Programmer",
+          "period": "2025.04 - 2025.05",
+          "text": "Productized the research results from the science fair, optimizing the anti-interference capability of the CNN following algorithm and the reaction speed of infrared camera obstacle avoidance, with stress testing and stability tuning for actual usage scenarios.",
+          "img": []
+        },
+        {
+          "title": "International Space Station Kibo Robot Programming Challenge (Kibo-RPC)",
+          "place": "Primary Role: Lead Programmer & Spatial Computation Function Designer",
+          "period": "2025.04 - 2025.07",
+          "text": "Conducted spatial path planning for Astrobee robot positioning and navigation in a microgravity environment. Through spatial vector operations and precise ArUco coordinate calibration algorithms, achieved efficient task execution in the simulated ISS space environment.",
+          "img": [
+            "../../../content/images/experience/Kibo-RPC/1.jpg",
+            "../../../content/images/experience/Kibo-RPC/2.png",
+            "../../../content/images/experience/Kibo-RPC/3.png",
+            "../../../content/images/experience/Kibo-RPC/4.jpg",
+            "../../../content/images/experience/Kibo-RPC/5.png",
+            "../../../content/images/experience/Kibo-RPC/6.png",
+            "../../../content/images/experience/Kibo-RPC/7.png",
+            "../../../content/images/experience/Kibo-RPC/8.png"
+          ]
+        },
+        {
+          "title": "21st Micromouse and Intelligent Wheel Robot Competition (Line Maze)",
+          "place": "Primary Role: Programmer",
+          "period": "2025.06 - 2025.08",
+          "text": "Designed maze solving strategies based on Depth-First or Breadth-First search and enhanced light sensor data feedback processing, improving the judgment efficiency and stability of the robot in complex paths.",
+          "img": [
+            "../../../content/images/experience/tmirc2025/1.png"
+          ]
+        },
+        {
+          "title": "Visual Recognition Technology Research / Utility Model Patent / Lead Inventor",
+          "place": "Utility Model Patent - No. M676198",
+          "period": "2025.10 (Publication Date) - Present",
+          "text": "Successfully obtained a Republic of China (Taiwan) utility model patent. The core of this technology is a high-precision CNN target identification and dynamic tracking algorithm, solving the pain point of traditional automation equipment losing targets in dynamic environments, while incorporating multiple sensors for high lifestyle application value.",
+          "img": [
+            "../../../content/images/experience/taiwan/1.png"
+          ]
+        },
+        {
+          "title": "2025 Taiwan Innotech Expo Invention Contest",
+          "place": "Patent Title: Target Following Shopping Cart System",
+          "period": "2024.09 - 2025.10",
+          "text": "Represented the school to exhibit and showcase the final results of the patented technology. Interacted with many industry professionals and the general public regarding the commercial application prospects or feedback of automation technology, while iterating and re-optimizing system functions based on market feedback.",
+          "img": [
+            "../../../content/images/experience/tie/1.png"
+          ]
+        },
+        {
+          "title": "114th Academic Year Industrial High School Skills Competition Competitor",
+          "place": "Robot Arm Technology Category",
+          "period": "2025.08 - 2025.12",
+          "text": "Participated in the National Industrial Skills Competition, progressively learning and exploring robot arm path optimization and Raspberry Pi integration with computer vision under the guidance of Fanuc engineers. Accumulated practical experience in precise debugging and system tuning under high-pressure environments.",
+          "img": [
+            "../../../content/images/experience/sci-me/1.png"
+          ]
+        },
+        {
+          "title": "Independent App Developer",
+          "place": "Google Play Store",
+          "period": "2026.02 - Present",
+          "text": "Successfully launched the student education tool App 'Uni', responsible for the complete development lifecycle from backend architecture and design to launch compliance processes.",
+          "img": [
+            "../../../content/images/experience/uni/1.png"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "heading": "Education & Professional Certifications",
+      "items": [
+        {
+          "title": "Information Technology - Grade 12 Student",
+          "place": "Chi-Ying Senior High School",
+          "period": "2023 - 2026",
+          "text": "Participated in multiple technical competitions, transforming classroom knowledge into actual project outputs and patent results.",
+          "img": []
+        },
+        {
+          "title": "Network Architecture & Security Implementation",
+          "place": "Practical Operations Experience (CloudXact)",
+          "period": "2021.10 - Present",
+          "text": "Experienced in configuring industrial-grade network equipment such as Fortinet and Cisco; familiar with Linux system administration and network security defense practices.",
+          "img": [
+            "../../../content/images/education/network/1.jpg",
+            "../../../content/images/education/network/2.jpg"
+          ]
+        },
+        {
+          "title": "2024 ArduBot Pro Workshop",
+          "place": "Dept. of Electronic Engineering, Lungwa University of Science and Technology",
+          "period": "2024.07 - 2024.07",
+          "text": "Participated in Micromouse control practice workshop, in-depth learning of Arduino embedded system development and sensor integration applications. Performed hardware assembly and motor drive control implementation through the ArduBot Pro platform, laying a solid foundation for subsequent mechatronics integration and logic control for competitions.",
+          "img": [
+            "../../../content/images/education/school/1.png",
+            "../../../content/images/education/school/2.jpg"
+          ]
+        },
+        {
+          "title": "EDC Medical Science Exploration Camp",
+          "place": "EDC Talent Exploration Center",
+          "period": "2025.08 - 2025.08",
+          "text": "Participated in medical field practical exploration, learning basic clinical medical knowledge and healthcare system operations. Explored the application potential and implementation space of AI technology and automation systems in future Smart Healthcare (E-Health) and assisted diagnosis through cross-disciplinary learning.",
+          "img": [
+            "../../../content/images/education/edc/1.jpg",
+            "../../../content/images/education/edc/2.jpg"
+          ]
+        },
+        {
+          "title": "Gemini Certified Educator",
+          "place": "Google for Education",
+          "period": "2025.09 - 2028.09",
+          "text": "Obtained official Google certification, mastering the application of generative AI in education and work scenarios. Possess professional knowledge in using Gemini to optimize teaching processes, automate content generation, and enhance digital collaboration efficiency.",
+          "img": [
+            "../../../content/images/education/Google/1.png"
+          ]
+        },
+        {
+          "title": "AI Fundamentals: Foundations for Understanding AI",
+          "place": "IBM-SkillsBuild",
+          "period": "2026.02 - Present",
+          "text": "Deeply understanding the history, ethics, and core technical concepts of Artificial Intelligence. From machine learning basics to neural network operation principles, establishing a systematic theoretical framework for AI technology.",
+          "img": [
+            "../../../content/images/education/IBM/1.png"
+          ]
+        },
+        {
+          "title": "AI Fundamentals: Language and Vision in AI",
+          "place": "IBM-SkillsBuild",
+          "period": "2026.02 - Present",
+          "text": "Focused on Natural Language Processing (NLP) and Computer Vision (CV) application practices. Exploring how models parse human language and visual information, linking this to my current image recognition and utility patent research.",
+          "img": [
+            "../../../content/images/education/IBM/2.png"
+          ]
+        },
+        {
+          "title": "Elements of AI",
+          "place": "Jointly awarded by University of Helsinki & MinnaLearn",
+          "period": "2026.02 - Present",
+          "text": "Passed the AI general education certification from top European institutions, mastering the logical foundations and probability prediction models of AI, further enhancing understanding of AI algorithm social applications and technical limitations.",
+          "img": [
+            "../../../content/images/education/MinnaLearn/1.png"
+          ]
+        },
+        {
+          "title": "Workflow Specialist Certificate",
+          "place": "Asana",
+          "period": "2026.02 - 2027.02",
+          "text": "Obtained certification from the project management platform Asana, mastering digital workflow design and team management skills. Able to use systematic tools to optimize development progress tracking and improve operation efficiency of CloudXact's cross-disciplinary projects.",
+          "img": [
+            "../../../content/images/education/Asana/1.png"
+          ]
+        },
+        {
+          "title": "Google Play Academy - Store Listing Certificate",
+          "place": "Google Play Academy",
+          "period": "2026.02 - 2029.02",
+          "text": "Mastered Google Play Store product listing and App Store Optimization (ASO) strategies. Applying this certification to the operations of 'Uni' App to achieve more precise user reach and product compliance management.",
+          "img": [
+            "../../../content/images/education/Google/2.png"
+          ]
+        }
+      ]
+    }
+  },
+  "contactPage": {
+    "title": "Contact",
+    "intro": {
+      "heading": "Contact for Collaboration",
+      "lead": "Let's launch the next technical implementation!",
+      "paragraphOne": "Whether it's complex backend architecture design, AI vision system development needs, or cross-domain software-hardware integration projects, feel free to contact me. We can explore how to transform your creative ideas into stable, high-efficiency system solutions together.",
+      "paragraphTwo": "Currently open for project commissions and technical collaborations after the second half of 2026. Typically replies within 24 hours."
+    },
+    "details": {
+      "email": "Email",
+      "phone": "Phone"
+    }
+  },
+  "works": {
+    "title": "Project Works",
+    "pageTitlePrefix": "Portfolio - Page ",
+    "pageTitleSuffix": "",
+    "detailTitlePrefix": "Project Details - ",
+    "workDetailsAria": "Project detailed information",
+    "client": "Partner / Client",
+    "category": "Technical Category",
+    "services": "Core Contribution",
+    "year": "Completion Year",
+    "liveSite": "Project Link / Demo",
+    "allWorks": "All Works",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "heading": "404 - Page Not Found",
+    "message": "Sorry, the page you are looking for does not exist or has been moved to a new path.",
+    "cta": "Back to Home"
+  }
+}

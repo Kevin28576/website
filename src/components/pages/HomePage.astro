@@ -1,0 +1,21 @@
+﻿---
+// layout
+import Layout from "../../layouts/Layout.astro";
+
+// components
+import Hero from "../sections/home/Hero.astro";
+import Services from "../sections/home/Services.astro";
+import About from "../sections/home/About.astro";
+import Faq from "../sections/home/Faq.astro";
+import { getLanguageFromPathname, getTranslations } from "../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Layout title={copy.home.title} description={copy.seo.homeDescription}>
+  <Hero />
+  <Services />
+  <About />
+  <Faq />
+</Layout>

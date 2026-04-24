@@ -1,0 +1,364 @@
+{
+  "seo": {
+    "homeDescription": "Kevin Tai｜專注於 AI 訓練、系統整合與後端開發的學生開發者，打造 CloudXact 並開發各類創新技術專案。",
+    "aboutDescription": "了解我的背景與技術歷程。",
+    "contactDescription": "聯絡我討論開發合作、專案委託或技術交流。",
+    "worksDescription": "瀏覽我的作品集。",
+    "notFoundDescription": "找不到頁面（404）"
+  },
+  "navigation": {
+    "home": "首頁",
+    "works": "作品",
+    "about": "關於",
+    "contact": "聯絡",
+    "openMenu": "開啟選單",
+    "closeMenu": "關閉選單"
+  },
+  "footer": {
+    "socialsHeading": "社群",
+    "navigationHeading": "導覽",
+    "socials": {
+      "discord": "Discord",
+      "instagram": "Instagram",
+      "twitter": "Twitter",
+      "github": "GitHub"
+    },
+    "copyright": "Kevin © 2026 版權所有",
+    "builtWithStart": "使用",
+    "builtWithMiddle": "架構，模板由",
+    "builtWithEnd": "提供"
+  },
+  "languageSwitcher": {
+    "title": "語言"
+  },
+  "home": {
+    "title": "首頁",
+    "hero": {
+      "intro": "嗨，我是 Kevin。是 CloudXact 的創辦人，同時也是熱衷於探索技術邊界的學生開發者。我專注於後端架構與軟硬體整合，擅長將複雜的邏輯轉化為流暢的產品。從取得技術專利到成功上架應用服務，我致力於用程式碼連結數位與實體世界，透過技術整合實踐各種創新的產品或技術想像。",
+      "cta": "專案討論 / 合作洽談",
+      "name": "TAI, TZU-HENG",
+      "imageAlt": "Kevin"
+    },
+    "selectedWorks": {
+      "heading": "精選專案",
+      "cta": "查看所有作品"
+    },
+    "services": {
+      "heading": "核心技術能力",
+      "items": [
+        {
+          "title": "全端系統整合",
+          "text": "擅長跨領域技術串接，將軟體開發、硬體控制與網路架構整合為完整方案。具備從底層邏輯規劃到最終系統部署的實戰經驗，確保多模組系統在實際場景中穩定運行並落地。"
+        },
+        {
+          "title": "自動化與電腦視覺",
+          "text": "專注於影像辨識與智慧自動化整合，具備模型訓練、推論優化及硬體端部署經驗。曾獲新型發明專利並應用於目標追蹤購物車體系統，並參與114學年度工科技藝競賽機械手臂技術職種，實現精準的自動化決策學習與視覺化監控實作經驗。"
+        },
+        {
+          "title": "高效能後端開發",
+          "text": "以 Node.js 與 TypeScript 為核心建構分散式 API 架構，結合 Python 處理複雜數據與 AI 模型推理。重視資料流安全性與擴展性，能設計支撐高併發請求且易於維護的伺服器環境。"
+        },
+        {
+          "title": "即時數據處理與整合",
+          "text": "擅長串接多源 API 與 WebSocket 實作即時數據監測，並具備處理非結構化資料的經驗。能設計高效的排程任務與資料清洗流程，專利實作上可確保前端視覺化與監控系統能獲得準確、低延遲的即時資訊。"
+        },
+        {
+          "title": "雲端與基礎架構運維",
+          "text": "具備 CloudXact 服務的實務運維經驗，精通 Linux 環境、Docker 容器化部署與網路安全配置（Fortinet/Cisco）。能規劃具防禦能力的架構，確保系統在雲端與實體伺服器的高效表現。"
+        }
+      ]
+    },
+    "about": {
+      "heading": "關於我",
+      "intro": "我是 Kevin，一名專注於軟硬整合與基礎架構的學生開發者，也是 CloudXact 的創辦人。",
+      "paragraphOne": "我習慣從問題的本質出發，將抽象需求拆解為精確的系統架構。對我而言，工程的價值不在於「功能完成」，而在於定義邊界並確保系統的「可驗證性」。不論是獲得新型發明專利中的 AI 影像辨識系統，或是支撐即時數據的後端架構，我始終追求在複雜限制下尋求最優解、最穩定的技術解答。",
+      "paragraphTwo": "透過 CloudXact 的營運與全國工科技藝競賽的實戰洗禮，我學會如何在真實場景下應對壓力與技術挑戰。我相信真正有價值的技術，必須能走出實驗室，在真實環境中穩定地解決問題。我熱衷於將前沿的 AI 應用與自動化技術，轉化為能夠落地且具備影響力的產品實體。",
+      "cta": "探索我的技術歷程",
+      "imageAlt": "Kevin"
+    },
+    "faq": {
+      "heading": "常見問題",
+      "items": [
+        {
+          "title": "目前提供哪些形式的技術合作？",
+          "text": "我目前專提供「後端核心開發」與「AI 視覺系統整合」服務。包含高效能 RESTful/gRPC API 設計、分散式架構規劃，以及將電腦視覺模型（如目標追蹤、影像辨識）封裝為可供調用的系統模組。無論是從零建構後端服務，還是將 AI 落地到現有系統，我都能提供完整的技術支援。"
+        },
+        {
+          "title": "你的核心技術棧（Tech Stack）為何？",
+          "text": "我以 TypeScript / Node.js 構建高併發的後端系統與分散式架構；並運用 Python 處理 AI 模型訓練（PyTorch/TensorFlow）與複雜數據流。在基礎設施端，則結合 Docker 容器化技術與 Linux 環境，實現自動化部署與維運。"
+        },
+        {
+          "title": "在後端與 API 設計上，你重視哪些細節？",
+          "text": "我追求 API 的「易用性」與「強健性」。開發過程中，我根據不同環境需求常以 TypeScript / Node.js 或 Python 為核心，嚴格遵循 OpenAPI (Swagger) 標準進行文件化，並重視數據檢驗、錯誤處理與資料流的安全性，確保後端架構具備良好的擴展性與維護性。"
+        },
+        {
+          "title": "如何確保專案能穩定「落地」而不只是原型？",
+          "text": "憑藉參與眾多國家級競賽與獲取新型發明專利的實務經驗，我深知系統穩定性是產品化的核心。我在開發初期即引入單元測試與邊界壓力測試，並透過實驗設計精確定位潛在失效點。並持續維護並直接投入生產環境的穩健系統。"
+        },
+        {
+          "title": "關於 CloudXact 的營運背景？",
+          "text": "CloudXact 是我創立的技術工作室，專注於雲端服務與系統開發應用。透過實際運營伺服器架構與維護網路安全（Fortinet/Cisco），我累積了豐富的實戰經驗，這讓我能從運維與使用者的角度反向優化開發流程與產品。"
+        },
+        {
+          "title": "是否具備遠端協作與專案管理能力？",
+          "text": "是的，我習慣使用 Git 進行版本控制、文件化協作（Markdown/Notion）與非同步溝通。即使是跨地區合作，我也能確保開發節點透明、進度可追蹤，提供高效率的開發溝通。"
+        }
+      ]
+    }
+  },
+  "aboutPage": {
+    "title": "關於",
+    "intro": {
+      "heading": "認識 Kevin",
+      "paragraphOne": "我是一位專注於系統架構與軟硬整合的學生開發者。目前正在經營 CloudXact 工作室，致力於將複雜的邏輯轉化為穩定運行的產品。",
+      "paragraphTwo": "自國中時期起，我便開始接觸後端開發以及 Discord 機器人的製作，上高中後更是深耕於後端開發與自動化控制領域。我深信技術的價值在於解決現實問題，因此我的開發流程始於需求分析，終於可靠的系統落地。從獲得新型發明專利到運營雲端服務，我持續在限制中尋求最優的解答。",
+      "imageAlt": "Kevin"
+    },
+    "experience": {
+      "heading": "技術歷程與實踐",
+      "items": [
+        {
+          "title": "創辦人 / 核心開發者",
+          "place": "CloudXact",
+          "period": "2021.10 - 至今",
+          "text": "與夥伴創立工作室並主導雲端伺服器架構設計。我在團隊中除了擔任創辦人角色外，也負責開發高效能 API、Docker 容器化部署及網路安全維運，為用戶提供穩定且具基礎防禦力的系統環境。",
+          "img": [
+            "../../../content/images/experience/cloudxact/1.png",
+            "../../../content/images/experience/cloudxact/2.png",
+            "../../../content/images/experience/cloudxact/3.png",
+            "../../../content/images/experience/cloudxact/4.png",
+            "../../../content/images/experience/cloudxact/5.png",
+            "../../../content/images/experience/cloudxact/6.png"
+          ]
+        },
+        {
+          "title": "第二十屆電腦鼠暨智慧輪型機器人競賽（競速組）",
+          "place": "主要擔任程式設計之角色",
+          "period": "2024.07 - 2024.08",
+          "text": "負責自動尋跡演算法構思與馬達 PID 控制調優，在高流速的競賽環境下優化路徑跟隨邏輯，實現精準且高速的路徑跟隨。",
+          "img": [
+            "../../../content/images/experience/tmirc2024/2.jpg",
+            "../../../content/images/experience/tmirc2024/3.jpg",
+            "../../../content/images/experience/tmirc2024/4.jpg"
+          ]
+        },
+        {
+          "title": "啟英高中電機電子群專業群科專題製作校內競賽",
+          "place": "專題名稱—自駕購，主要擔任第一發明人與程式、機構設計之角色",
+          "period": "2024.09 - 2025.01",
+          "text": "主導自駕購物車原型設計，整合硬體傳感器與嵌入式系統，驗證軟硬體協作之可行性，並成功轉化為具備市場潛力的技術雛型。",
+          "img": [
+            "../../../content/images/experience/cyvs/FollowCart.drawio.png"
+          ]
+        },
+        {
+          "title": "桃園市第65屆中小學科學展覽會高中組（電腦與資訊學科）",
+          "place": "自駕購—基於人工智慧與深度視覺之智慧購物車自動跟隨系統研究，主要擔任第一發明人與程式、機構設計之角色",
+          "period": "2024.01 - 2025.04",
+          "text": "深入研究 CNN卷積神經網路，透過視覺模型訓練實現精準的人體特徵辨識與動態跟隨。此研究結合了電腦視覺與自動化控制，同時我依舊負責後端 API 的設計與調用。",
+          "img": [
+            "../../../content/images/experience/science/1.png"
+          ]
+        },
+        {
+          "title": "全國114年專題實作及創意競賽競賽(專題組)",
+          "place": "專題名稱—導盲機器犬，主要擔任程式設計之角色",
+          "period": "2025.04 - 2025.05",
+          "text": "將科展研究成果實際產品化，優化 CNN跟隨演算法的抗干擾能力與紅外線鏡頭避障的反應速度，並針對實際使用場景進行壓力測試與穩定性調校。",
+          "img": []
+        },
+        {
+          "title": "國際太空站Kibo機器人程式設計挑戰賽（Kibo-RPC）",
+          "place": "主要擔任第一程式設計與空間計算函數設計之角色",
+          "period": "2025.04 - 2025.07",
+          "text": "針對微重力環境下的 Astrobee 機器人定位與導航進行空間路徑規劃，透過空間向量運算與精確的 ArUco 座標校準演算法，實現在模擬 ISS 太空環境中的高效任務執行。",
+          "img": [
+            "../../../content/images/experience/Kibo-RPC/1.jpg",
+            "../../../content/images/experience/Kibo-RPC/2.png",
+            "../../../content/images/experience/Kibo-RPC/3.png",
+            "../../../content/images/experience/Kibo-RPC/4.jpg",
+            "../../../content/images/experience/Kibo-RPC/5.png",
+            "../../../content/images/experience/Kibo-RPC/6.png",
+            "../../../content/images/experience/Kibo-RPC/7.png",
+            "../../../content/images/experience/Kibo-RPC/8.png"
+          ]
+        },
+        {
+          "title": "第二十一屆電腦鼠暨智慧輪型機器人競賽（線迷宮組）",
+          "place": "主要擔任程式設計之角色",
+          "period": "2025.06 - 2025.08",
+          "text": "設計基於深度優先或廣度優先搜索的迷宮演算策略，並強化光感測器數據的回傳處理，提升機器人在複雜路徑中的判斷效率與穩定性。",
+          "img": [
+            "../../../content/images/experience/tmirc2025/1.png"
+          ]
+        },
+        {
+          "title": "視覺辨識技術研究 / 新型發明專利 / 第一發明人",
+          "place": "新型發明專利 - 第 M676198 號",
+          "period": "2025.10（公告日） - 至今",
+          "text": "成功取得中華民國新型發明專利。本技術核心為高精度的CNN目標識別與動態追蹤算法，解決了傳統自動化設備在動態環境中易遺失目標的痛點，同時具備多種感測器具備高度的生活應用價值。",
+          "img": [
+            "../../../content/images/experience/taiwan/1.png"
+          ]
+        },
+        {
+          "title": "2025台灣創新技術博覽會發明競賽",
+          "place": "專利名稱:目標跟隨購物車系統",
+          "period": "2024.09 - 2025.10",
+          "text": "代表學校參展並展示專利技術的最終成果，與諸多業界人士與一般民眾交流自動化技術的商業應用前景或反饋，同時針對市場回饋進行系統功能之疊代與再優化。",
+          "img": [
+            "../../../content/images/experience/tie/1.png"
+          ]
+        },
+        {
+          "title": "114學年度工業類技藝競賽選手",
+          "place": "機械手臂技術職種",
+          "period": "2025.08 - 2025.12",
+          "text": "參與全國工科技藝競賽，透過原廠 Fanuc 工程師逐步學習與探索機械手臂路徑優化與樹莓派搭配影像視覺整合，累積了在高壓力環境下進行精確除錯與系統調優的實戰能力。",
+          "img": [
+            "../../../content/images/experience/sci-me/1.png"
+          ]
+        },
+        {
+          "title": "獨立 App 開發者",
+          "place": "Google Play Store",
+          "period": "2026.02 - 至今",
+          "text": "成功推出學生教育工具類 App 「予你 Uni」，負責從後端架構與設計到上架合規流程的完整開發生命週期。",
+          "img": [
+            "../../../content/images/experience/uni/1.png"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "heading": "學歷與專業認證",
+      "items": [
+        {
+          "title": "資訊科 - 高三學生",
+          "place": "啟英高中",
+          "period": "2023 - 2026",
+          "text": "多次參與技術競賽，並將課堂知識轉化為實際的專案產出與專利成果。",
+          "img": []
+        },
+        {
+          "title": "網路架構與安全實作",
+          "place": "實務維運經驗 (CloudXact)",
+          "period": "2021.10 - 至今",
+          "text": "具備 Fortinet、Cisco 等工業級網路設備配置經驗，熟悉 Linux 系統管理與網路安全防護實務。",
+          "img": [
+            "../../../content/images/education/network/1.jpg",
+            "../../../content/images/education/network/2.jpg"
+          ]
+        },
+        {
+          "title": "2024 年 ArduBot Pro 研習",
+          "place": "龍華科技大學電子工程系",
+          "period": "2024.07 - 2024.07",
+          "text": "參與電腦鼠控制實務研習，深入學習 Arduino 嵌入式系統開發與感測器整合應用。透過 ArduBot Pro 平台進行硬體組裝與馬達驅動控制實作，打下對後續電腦鼠比賽的扎實的機電整合與邏輯控制基礎。",
+          "img": [
+            "../../../content/images/education/school/1.png",
+            "../../../content/images/education/school/2.jpg"
+          ]
+        },
+        {
+          "title": "EDC 醫學學群探索營",
+          "place": "EDC專長探索中心",
+          "period": "2025.08 - 2025.08",
+          "text": "參與醫學領域實務探索，學習基礎臨床醫學知識與醫療體系運作。透過跨領域學習，探索 AI 技術與自動化系統在未來智慧醫療（E-Health）與輔助診斷中的應用潛力與實作空間。",
+          "img": [
+            "../../../content/images/education/edc/1.jpg",
+            "../../../content/images/education/edc/2.jpg"
+          ]
+        },
+        {
+          "title": "Gemini Certified Educator",
+          "place": "Google for Education",
+          "period": "2025.09 - 2028.09",
+          "text": "獲得 Google 官方認證，掌握生成式 AI 在教育與工作場景的應用。具備運用 Gemini 優化教學流程、自動化內容生成及提升數位協作效率的專業知識。",
+          "img": [
+            "../../../content/images/education/Google/1.png"
+          ]
+        },
+        {
+          "title": "AI Fundamentals: Foundations for Understanding AI",
+          "place": "IBM-SkillsBuild",
+          "period": "2026.02 - 至今",
+          "text": "深入理解人工智慧的發展史、倫理規範與核心技術概念。從機器學習基礎到神經網路運作原理，建立系統化的 AI 技術理論框架。",
+          "img": [
+            "../../../content/images/education/IBM/1.png"
+          ]
+        },
+        {
+          "title": "AI Fundamentals: Language and Vision in AI",
+          "place": "IBM-SkillsBuild",
+          "period": "2026.02 - 至今",
+          "text": "專注於自然語言處理（NLP）與電腦視覺（CV）的應用實務。探索模型如何解析人類語言與視覺資訊，並將其連結至我目前的影像辨識與新型專利研究中。",
+          "img": [
+            "../../../content/images/education/IBM/2.png"
+          ]
+        },
+        {
+          "title": "Elements of AI",
+          "place": "赫爾辛基大學 (University of Helsinki) 與 MinnaLearn 共同頒發",
+          "period": "2026.02 - 至今",
+          "text": "通過歐洲頂尖學府的人工智慧通識認證，掌握 AI 的邏輯基礎與機率預測模型，進一步提升對 AI 演算法在社會應用與技術限制上的理解。",
+          "img": [
+            "../../../content/images/education/MinnaLearn/1.png"
+          ]
+        },
+        {
+          "title": "Workflow Specialist Certificate",
+          "place": "Asana",
+          "period": "2026.02 - 2027.02",
+          "text": "獲得專案管理平台 Asana 認證，掌握數位工作流設計與團隊管理技巧。能運用系統化工具優化開發進度追蹤，提升 CloudXact 跨領域專案的運作效率。",
+          "img": [
+            "../../../content/images/education/Asana/1.png"
+          ]
+        },
+        {
+          "title": "Google Play Academy - Store Listing Certificate",
+          "place": "Google Play Academy",
+          "period": "2026.02 - 2029.02",
+          "text": "掌握 Google Play Store 產品上架與商店轉化率優化（ASO）策略。將此認證應用於「予你 Uni」App 的營運，實現更精準的用戶觸擊與產品合規管理。",
+          "img": [
+            "../../../content/images/education/Google/2.png"
+          ]
+        }
+      ]
+    }
+  },
+  "contactPage": {
+    "title": "聯絡",
+    "intro": {
+      "heading": "聯絡合作",
+      "lead": "讓我們啟動下一個技術實踐！",
+      "paragraphOne": "不論是複雜的後端架構設計、AI 視覺系統的開發需求，還是跨領域的軟硬體整合專案，歡迎與我聯繫。我們能共同探討如何將你的創意轉化為穩定、高效的系統解決方案。",
+      "paragraphTwo": "目前開放 2026 下半年之後的專案委託與技術合作，通常於 24 小時內回覆。"
+    },
+    "details": {
+      "email": "Email",
+      "phone": "聯絡電話"
+    }
+  },
+  "works": {
+    "title": "專案作品",
+    "pageTitlePrefix": "專案集 - 第",
+    "pageTitleSuffix": " 頁",
+    "detailTitlePrefix": "專案詳情 -",
+    "workDetailsAria": "專案詳細資訊",
+    "client": "合作對象 / 客戶",
+    "category": "技術類別",
+    "services": "核心貢獻",
+    "year": "完成年份",
+    "liveSite": "專案連結 / 成果展示",
+    "allWorks": "所有作品",
+    "previous": "上一頁",
+    "next": "下一頁"
+  },
+  "notFound": {
+    "title": "找不到頁面",
+    "heading": "404 - 找不到頁面",
+    "message": "抱歉，您所尋找的頁面不存在，或已經遷移至新的路徑。",
+    "cta": "返回首頁"
+  }
+}

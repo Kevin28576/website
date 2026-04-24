@@ -1,0 +1,87 @@
+---
+// stylesheet
+import "../styles/global.css";
+
+// components
+import BaseHead from "../components/global/BaseHead.astro";
+import Wrapper from "../components/global/Wrapper.astro";
+import NavBar from "../components/global/Navigation.astro";
+import Footer from "../components/global/Footer.astro";
+import LanguageSwitcher from "../components/global/LanguageSwitcher.astro";
+import { getLanguageFromPathname, languageMeta } from "../i18n";
+
+// assets
+import bg from "../assets/images/bg.jpg";
+import { getImage } from "astro:assets";
+const backgroundImage = await getImage({src: bg, format:'jpg'})
+
+// props
+const {title, description, titleTemplate, siteName, ogImage, twitterSite, themeColor, locale, ...seoProps } = Astro.props;
+const language = getLanguageFromPathname(Astro.url.pathname);
+const activeLocale = locale ?? languageMeta[language].ogLocale;
+const htmlLang = languageMeta[language].htmlLang;
+---
+
+<!doctype html>
+<html lang={htmlLang} data-lang={language} class="scroll-smooth">
+	<BaseHead 
+		title={title}
+      	description={description}
+      	titleTemplate={titleTemplate}
+    	siteName={siteName}
+      	ogImage={ogImage}
+      	twitterSite={twitterSite}
+      	themeColor={themeColor}
+      	locale={activeLocale}
+      	{...seoProps}
+	/>
+	<script is:inline>
+		document.documentElement.classList.add("js");
+
+		const setupRevealAnimations = () => {
+			const items = document.querySelectorAll(".reveal");
+			if (!items.length) return;
+
+			const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+			if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+				items.forEach((item) => item.classList.add("is-visible"));
+				return;
+			}
+
+			const observer = new IntersectionObserver(
+				(entries) => {
+					for (const entry of entries) {
+						if (!entry.isIntersecting) continue;
+						entry.target.classList.add("is-visible");
+						observer.unobserve(entry.target);
+					}
+				},
+				{
+					threshold: 0.14,
+					rootMargin: "0px 0px -10% 0px",
+				},
+			);
+
+			items.forEach((item) => observer.observe(item));
+		};
+
+		if (document.readyState === "loading") {
+			document.addEventListener("DOMContentLoaded", setupRevealAnimations, { once: true });
+		} else {
+			setupRevealAnimations();
+		}
+	</script>
+	<body style=`background-image: url(${backgroundImage.src})` class="bg-cover bg-center bg-no-repeat bg-fixed  box-border">
+		<!-- Background noise effect -->
+		<div class="noise-[67,22,25] fixed inset-0 pointer-events-none"></div>
+		<!-- Wrapper component to make sure all content on the website is above the noise filter background -->
+		<Wrapper>
+			<NavBar />
+			<main class="flex flex-col xl:gap-48 lg:gap-40 gap-28">
+				<slot />
+			</main>
+			<Footer />
+		</Wrapper>
+		<LanguageSwitcher />
+	</body>
+</html>

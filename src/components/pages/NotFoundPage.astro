@@ -1,0 +1,25 @@
+﻿---
+// layout
+import Layout from "../../layouts/Layout.astro";
+
+// components
+import Container from "../elements/Container.astro";
+import Heading from "../elements/Heading.astro";
+import Text from "../elements/Text.astro";
+import Link from "../elements/Link.astro";
+import { getLanguageFromPathname, getTranslations } from "../../i18n";
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Layout title={copy.notFound.title} description={copy.seo.notFoundDescription}>
+  <Container variant={"xl"} class="text-center flex items-center">
+    <div class="flex flex-col gap-4">
+      <Heading tagName="h1" tagSize="h1">{copy.notFound.heading}</Heading>
+      <Text variant={"xl"} class="text-base-900">{copy.notFound.message}</Text>
+    </div>
+
+    <Link variant={"button"} href="/">{copy.notFound.cta}</Link>
+  </Container>
+</Layout>

@@ -1,0 +1,39 @@
+﻿---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+import Work from "../../elements/Work.astro";
+import Link from "../../elements/Link.astro";
+import { getLanguageFromPathname, getTranslations } from "../../../i18n";
+
+// content collections
+import { getCollection } from "astro:content";
+const works = await getCollection("works");
+const featuredWorks = works.filter((work) => work.data.isFeatured === true);
+
+const language = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(language);
+---
+
+<Container variant={"lg"} class="items-center">
+  <Heading tagName="h2" tagSize="h2" class="text-center reveal" data-reveal="up">
+    {copy.home.selectedWorks.heading}
+  </Heading>
+  <Container class="grid lg:grid-cols-2 grid-cols-1 gap-16">
+    {
+      featuredWorks.map((work, index) => (
+        <div class="reveal" data-reveal="zoom" style={`--reveal-delay: ${index * 90}ms;`}>
+          <Work
+            slug={work.data.slug}
+            featuredImage={work.data.featuredImage}
+            title={work.data.title}
+            client={work.data.client}
+            category={work.data.category}
+          >
+          </Work>
+        </div>
+      ))
+    }
+  </Container>
+  <Link variant={"button"} href="/works" class="reveal" data-reveal="up" style="--reveal-delay: 120ms;">{copy.home.selectedWorks.cta}</Link>
+</Container>

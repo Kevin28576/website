@@ -1,0 +1,39 @@
+﻿---
+import {
+  type Language,
+  getLanguageFromPathname,
+  getLocalizedPath,
+  getTranslations,
+  languageMeta,
+} from "../../i18n";
+
+const currentLanguage = getLanguageFromPathname(Astro.url.pathname);
+const copy = getTranslations(currentLanguage);
+
+const switchOptions: Language[] = ["en", "zh"];
+---
+
+<div class="fixed bottom-6 right-6 z-[60] rounded-sm border-2 border-base-900 bg-base-100/90 p-1 backdrop-blur-sm">
+  <div class="flex items-center gap-1">
+    <span class="sr-only">{copy.languageSwitcher.title}</span>
+    {
+      switchOptions.map((language) => {
+        const isActive = language === currentLanguage;
+        return (
+          <a
+            href={getLocalizedPath(Astro.url.pathname, language)}
+            aria-current={isActive ? "page" : undefined}
+            class:list={[
+              "px-3 py-1 text-16 font-grunge lang-cjk-normal-case transition-colors duration-150",
+              isActive
+                ? "bg-base-900 text-base-100"
+                : "text-base-900 hover:bg-base-300",
+            ]}
+          >
+            {languageMeta[language].label}
+          </a>
+        );
+      })
+    }
+  </div>
+</div>

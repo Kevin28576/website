@@ -1,0 +1,22 @@
+﻿---
+import WorkDetailPage from "../../components/pages/WorkDetailPage.astro";
+
+import type { GetStaticPaths } from "astro";
+import { getCollection } from "astro:content";
+
+export const getStaticPaths = (async () => {
+  const works = await getCollection("works", ({ data }) => !data.isDraft);
+  return works.map((work) => ({
+    params: {
+      page: work.data.slug,
+    },
+    props: {
+      work,
+    },
+  }));
+}) satisfies GetStaticPaths;
+
+const { work } = Astro.props;
+---
+
+<WorkDetailPage work={work} />
